@@ -12,3 +12,5 @@ As such it addresses very different topics, but nothing in here should
 be crucial or really hard to implement separately, it's mostly meant
 as a set of convenient tools to help experimenter provide similar
 functionalities.
+
+API's doc published on https://r2lab-python.readthedocs.io
