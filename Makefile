@@ -1,5 +1,3 @@
-include Makefile.pypi
-
 ##############################
 tags:
 	git ls-files | xargs etags
