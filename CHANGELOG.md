@@ -1,5 +1,10 @@
 # ChangeLog
 
+## 0.13.2 - 2026 Nov 30
+
+- refreshed publishing online doc to
+  r2lab-python.readthedocs.io
+
 ## 0.13.1 - 2026 Nov 12
 
 - `SidecarPayload.SUPPORTED` knows the new keys of the nodes: `state`,
